@@ -1,0 +1,14 @@
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /bin/Debug/net10.0/6 Sides Die
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /bin/Debug/net10.0/6 Sides Die.deps.json
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /bin/Debug/net10.0/6 Sides Die.runtimeconfig.json
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /bin/Debug/net10.0/6 Sides Die.dll
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /bin/Debug/net10.0/6 Sides Die.pdb
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.GeneratedMSBuildEditorConfig.editorconfig
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.AssemblyInfoInputs.cache
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.AssemblyInfo.cs
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.csproj.CoreCompileInputs.cache
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.dll
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/refint/6 Sides Die.dll
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.pdb
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/6 Sides Die.genruntimeconfig.cache
+/Users/j-wright/RiderProjects/6 Sides Die /6 Sides Die /obj/Debug/net10.0/ref/6 Sides Die.dll
